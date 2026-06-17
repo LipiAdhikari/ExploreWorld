@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book a Tour — ExploreWorld</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">🌍 ExploreWorld</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="packages.html">Packages</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+          <a href="booking.html" class="btn btn-book">Book Now</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Booking Hero -->
+    <section
+      class="packages-hero text-center text-white"
+      style="padding: 60px 20px 70px"
+    >
+      <div class="container">
+        <span class="hero-badge"> Secure Online Booking</span>
+        <h1 class="fw-bold mt-3">Book Your Dream Tour</h1>
+        <p class="hero-text">
+          Fill in your details below and our team will confirm your booking
+          within 24 hours.
+        </p>
+      </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section class="container" style="padding-top: 60px; padding-bottom: 80px">
+      <div class="row justify-content-center g-5">
+        <!-- Form Column -->
+        <div class="col-lg-7">
+          <div class="card shadow-sm p-4 booking-form-card">
+            <h4 class="fw-bold mb-1" style="color: #0b1f3a">Booking Details</h4>
+            <p class="text-muted mb-4" style="font-size: 0.88rem">
+              All fields marked * are required.
+            </p>
+
+            <form id="booking-form" novalidate>
+              <!-- Name Row -->
+              <div class="row g-3 mb-3">
+                <div class="col-sm-6">
+                  <label for="fname">First Name *</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="fname"
+                    placeholder="Ram"
+                    required
+                  />
+                </div>
+                <div class="col-sm-6">
+                  <label for="lname">Last Name *</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="lname"
+                    placeholder="Sharma"
+                    required
+                  />
+                </div>
+              </div>
+
+              <!-- Contact Row -->
+              <div class="row g-3 mb-3">
+                <div class="col-sm-6">
+                  <label for="email">Email Address *</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    placeholder="ram@email.com"
+                    required
+                  />
+                </div>
+                <div class="col-sm-6">
+                  <label for="phone">Phone Number</label>
+                  <input
+                    type="tel"
+                    class="form-control"
+                    id="phone"
+                    placeholder="+977 98XXXXXXXX"
+                  />
+                </div>
+              </div>
+
+              <!-- Package & Date Row -->
+              <div class="row g-3 mb-3">
+                <div class="col-sm-6">
+                  <label for="package">Select Package *</label>
+                  <select class="form-select" id="package" required>
+                    <option value="">-- Choose a Package --</option>
+                    <option>Everest Base Camp Trek</option>
+                    <option>Pokhara Lakeside Tour</option>
+                    <option>Chitwan Jungle Safari</option>
+                    <option>Kathmandu Heritage Tour</option>
+                    <option>Lumbini Spiritual Tour</option>
+                  </select>
+                </div>
+                <div class="col-sm-6">
+                  <label for="travel-date">Travel Date *</label>
+                  <input
+                    type="date"
+                    class="form-control"
+                    id="travel-date"
+                    required
+                  />
+                </div>
+              </div>
+
+              <!-- Travelers & Duration -->
+              <div class="row g-3 mb-3">
+                <div class="col-sm-6">
+                  <label for="travelers">Number of Travelers *</label>
+                  <select class="form-select" id="travelers" required>
+                    <option value="1">1 Traveler</option>
+                    <option value="2">2 Travelers</option>
+                    <option value="3">3 Travelers</option>
+                    <option value="4">4 Travelers</option>
+                    <option value="5">5+ Travelers</option>
+                  </select>
+                </div>
+                <div class="col-sm-6">
+                  <label for="duration">Preferred Duration</label>
+                  <select class="form-select" id="duration">
+                    <option>Flexible</option>
+                    <option>3–5 Days</option>
+                    <option>5–7 Days</option>
+                    <option>7–10 Days</option>
+                    <option>10+ Days</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Special Requests -->
+              <div class="mb-4">
+                <label for="requests">Special Requests</label>
+                <textarea
+                  class="form-control"
+                  id="requests"
+                  rows="3"
+                  placeholder="Any dietary requirements, accessibility needs, or special wishes…"
+                ></textarea>
+              </div>
+
+              <!-- Dynamic Summary -->
+              <div id="booking-summary" class="booking-summary mb-4">
+                <h6>Booking Summary</h6>
+                <div class="summary-row"><span>Name</span><span>—</span></div>
+                <div class="summary-row">
+                  <span>Package</span><span>—</span>
+                </div>
+                <div class="summary-row">
+                  <span>Travel Date</span><span>—</span>
+                </div>
+                <div class="summary-row">
+                  <span>Travelers</span><span>—</span>
+                </div>
+                <div class="summary-row">
+                  <span>Price/person</span><span>—</span>
+                </div>
+                <div class="summary-row"><span>Total</span><span>—</span></div>
+              </div>
+
+              <div class="d-grid">
+                <button type="submit" class="btn btn-primary btn-lg fw-bold">
+                  Confirm Booking
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Sidebar Info Column -->
+        <div class="col-lg-4">
+          <div
+            class="card shadow-sm p-4 mb-4 contact-info-card"
+            style="border-radius: 16px"
+          >
+            <h5 class="fw-bold mb-3" style="color: #0b1f3a">
+              Need Help Booking?
+            </h5>
+            <p class="text-muted mb-3" style="font-size: 0.88rem">
+              Our travel experts are here to help you plan the perfect trip.
+            </p>
+            <p class="mb-2"><strong>Phone:</strong> +977 9800-000000</p>
+            <p class="mb-2"><strong>Email:</strong> hello@exploreworld.com</p>
+            <p class="mb-0"><strong>Hours:</strong> Mon–Sat, 9AM–6PM (NPT)</p>
+          </div>
+
+          <div class="card shadow-sm p-4 mb-4" style="border-radius: 16px">
+            <h5 class="fw-bold mb-3" style="color: #0b1f3a">
+              Why Book With Us?
+            </h5>
+            <ul
+              class="list-unstyled mb-0"
+              style="font-size: 0.88rem; color: #5a6a8a"
+            >
+              <li class="mb-2">-Free cancellation up to 7 days before</li>
+              <li class="mb-2">-No hidden fees — transparent pricing</li>
+              <li class="mb-2">-Instant booking confirmation</li>
+              <li class="mb-2">-24/7 on-trip support</li>
+              <li class="mb-0">-Best price guarantee</li>
+            </ul>
+          </div>
+
+          <div
+            class="card p-4"
+            style="
+              border-radius: 16px;
+              background: linear-gradient(135deg, #0b1f3a, #1a56db);
+              color: white;
+            "
+          >
+            <h6 class="fw-bold mb-2">Group Discount</h6>
+            <p style="font-size: 0.85rem; opacity: 0.9; margin-bottom: 0">
+              Booking for 5+ travelers? Contact us for exclusive group rates and
+              custom itineraries.
+            </p>
+            <a
+              href="contact.html"
+              class="btn btn-light btn-sm mt-3 fw-bold"
+              style="border-radius: 999px"
+              >Get Group Quote</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container text-center">
+        <p class="mb-2">&copy; 2026 ExploreWorld. All Rights Reserved.</p>
+        <div>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </footer>
+
+    <button id="topBtn" aria-label="Scroll to top">↑</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

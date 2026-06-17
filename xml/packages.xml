@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<packages>
+
+  <package>
+    <name>Everest Base Camp Trek</name>
+    <destinations>Everest Region, Nepal</destinations>
+    <image>images/everest.jpg</image>
+    <duration>14 Days</duration>
+    <price>1200</price>
+    <type>Trekking</type>
+    <rating>4.9</rating>
+  </package>
+
+  <package>
+    <name>Pokhara Lakeside Tour</name>
+    <destinations>Pokhara, Nepal</destinations>
+    <image>images/pokhara.jpg</image>
+    <duration>4 Days</duration>
+    <price>300</price>
+    <type>Leisure</type>
+    <rating>4.7</rating>
+  </package>
+
+  <package>
+    <name>Chitwan Jungle Safari</name>
+    <destinations>Chitwan National Park, Nepal</destinations>
+    <image>images/chitwan.jpg</image>
+    <duration>3 Days</duration>
+    <price>250</price>
+    <type>Wildlife</type>
+    <rating>4.6</rating>
+  </package>
+
+  <package>
+    <name>Kathmandu Heritage Tour</name>
+    <destinations>Kathmandu Valley, Nepal</destinations>
+    <image>images/kathmandu.jpg</image>
+    <duration>2 Days</duration>
+    <price>150</price>
+    <type>Cultural</type>
+    <rating>4.8</rating>
+  </package>
+
+  <package>
+    <name>Lumbini Spiritual Tour</name>
+    <destinations>Lumbini, Nepal</destinations>
+    <image>images/lumbini.jpg</image>
+    <duration>2 Days</duration>
+    <price>180</price>
+    <type>Religious</type>
+    <rating>4.7</rating>
+  </package>
+
+  <package>
+    <name>Upper Mustang Expedition</name>
+    <destinations>Upper Mustang, Nepal</destinations>
+    <image>images/mustang.jpg</image>
+    <duration>10 Days</duration>
+    <price>950</price>
+    <type>Adventure</type>
+    <rating>4.8</rating>
+  </package>
+
+  <package>
+    <name>Ghandruk Village Trek</name>
+    <destinations>Annapurna Region, Nepal</destinations>
+    <image>images/ghandruk.jpg</image>
+    <duration>5 Days</duration>
+    <price>420</price>
+    <type>Trekking</type>
+    <rating>4.6</rating>
+  </package>
+
+  <package>
+    <name>Marpha Apple Trail</name>
+    <destinations>Mustang Valley, Nepal</destinations>
+    <image>images/marpha.jpg</image>
+    <duration>7 Days</duration>
+    <price>580</price>
+    <type>Adventure</type>
+    <rating>4.5</rating>
+  </package>
+
+  <package>
+    <name>Dhorpatan Wildlife Reserve</name>
+    <destinations>Dhorpatan, Baglung, Nepal</destinations>
+    <image>images/dhorpatan.jpg</image>
+    <duration>6 Days</duration>
+    <price>490</price>
+    <type>Wildlife</type>
+    <rating>4.4</rating>
+  </package>
+
+</packages>

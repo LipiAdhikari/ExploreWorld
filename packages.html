@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tour Packages — ExploreWorld</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">🌍 ExploreWorld</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="packages.html">Packages</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="gallery.html">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+          <a href="booking.html" class="btn btn-book">Book Now</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="packages-hero text-center text-white">
+      <div class="container py-5">
+        <span class="hero-badge">🗺️ 20+ Curated Packages</span>
+        <h1 class="fw-bold mt-3">Tour Packages</h1>
+        <p class="hero-text">
+          Carefully designed travel packages with hotels, guides, transport and
+          unforgettable experiences included.
+        </p>
+      </div>
+    </section>
+
+    <!-- Package Type Cards -->
+    <section class="container" style="padding-top: 60px; padding-bottom: 20px">
+      <div class="text-center mb-5">
+        <p
+          class="text-uppercase fw-bold mb-1"
+          style="color: #1a56db; font-size: 0.8rem; letter-spacing: 1.5px"
+        >
+          TRAVEL STYLES
+        </p>
+        <h2 class="section-title">Choose Your Adventure</h2>
+      </div>
+      <div class="row g-4 text-center">
+        <div class="col-md-4">
+          <div class="package-type-card h-100">
+            <div class="fs-1">🌿</div>
+            <h5>Adventure</h5>
+            <p>
+              Perfect for travelers seeking excitement and exploration in the
+              wild.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="package-type-card h-100">
+            <div class="fs-1">💎</div>
+            <h5>Luxury</h5>
+            <p>Premium stays, private experiences and top-class comfort.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="package-type-card h-100">
+            <div class="fs-1">⭐</div>
+            <h5>Premium</h5>
+            <p>The perfect balance between comfort, quality and value.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Packages from XML -->
+    <section class="container" style="padding-bottom: 60px">
+      <div class="text-center mb-5">
+        <p
+          class="text-uppercase fw-bold mb-1"
+          style="color: #1a56db; font-size: 0.8rem; letter-spacing: 1.5px"
+        >
+          ALL PACKAGES
+        </p>
+        <h2 class="section-title">Explore Our Tours</h2>
+        <p class="section-subtitle mx-auto">
+          Handpicked experiences across Nepal's most breathtaking destinations.
+        </p>
+      </div>
+      <div class="row g-4" id="packages-container">
+        <!-- Loaded by main.js from XML -->
+      </div>
+    </section>
+
+    <!-- What's Included -->
+    <section class="included-section">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p
+            class="text-uppercase fw-bold mb-1"
+            style="color: #1a56db; font-size: 0.8rem; letter-spacing: 1.5px"
+          >
+            ALL INCLUSIVE
+          </p>
+          <h2 class="section-title">What's Included</h2>
+        </div>
+        <div class="row g-4 text-center">
+          <div class="col-md-3 col-6">
+            <div class="included-card">
+              <h1>✈️</h1>
+              <h5>Transfers</h5>
+              <p>Airport pickup and drop services included.</p>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="included-card">
+              <h1>🏨</h1>
+              <h5>Hotels</h5>
+              <p>Comfortable, quality accommodation throughout.</p>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="included-card">
+              <h1>🗺️</h1>
+              <h5>Guides</h5>
+              <p>Professional local tour guides by your side.</p>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="included-card">
+              <h1>📞</h1>
+              <h5>Support</h5>
+              <p>24/7 travel assistance whenever you need it.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section text-center text-white">
+      <div class="container py-5">
+        <h2>Need a Custom Tour?</h2>
+        <p>
+          Let us craft a personalized travel experience based on your
+          preferences and budget.
+        </p>
+        <a href="booking.html" class="btn btn-light me-2">Book Now</a>
+        <a href="contact.html" class="btn btn-outline-light">Contact Us</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container text-center">
+        <p class="mb-2">&copy; 2026 ExploreWorld. All Rights Reserved.</p>
+        <div>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </footer>
+
+    <button id="topBtn" aria-label="Scroll to top">↑</button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
