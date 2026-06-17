@@ -639,13 +639,22 @@ section {
 
 /* About who we are image */
 .about-img-placeholder {
-  background: linear-gradient(135deg, #e8f2ff, #c5dbff);
   border-radius: var(--radius-card);
   height: 320px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 5rem;
+  overflow: hidden;
+}
+
+.about-img-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+/* hover effect */
+.about-img-placeholder:hover img {
+  transform: scale(1.08);
 }
 
 /* =========================
